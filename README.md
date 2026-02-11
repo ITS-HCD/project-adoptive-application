@@ -25,8 +25,7 @@ Instead of just fixing code after the fact, we're refining the context we pass t
 - **Repeatable sections** for household members, references, employment history
 - **Application review page** with edit capabilities
 - **Print-friendly styles** for saving copies
-- **Local storage persistence** to preserve progress
-- **Fully accessible** using NYSDS web components
+- **Accessible components** using NYSDS web components
 
 ## NYS Design System MCP Server
 
@@ -48,7 +47,7 @@ The [Model Context Protocol (MCP)](https://modelcontextprotocol.io/) server for 
 
 ### How It Works
 
-When Claude Code uses the MCP server, it receives structured information about:
+When an LLM uses the MCP server, it receives structured information about:
 
 - **Component APIs** — Properties, events, slots, and their types/defaults
 - **Design Tokens** — CSS variables for colors, spacing, typography with semantic meanings
