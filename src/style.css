@@ -1,0 +1,266 @@
+/* Main application styles */
+
+/* Demo warning banner */
+.demo-warning-banner {
+  position: sticky;
+  top: 0;
+  z-index: 10000;
+  background-color: var(--nys-color-warning);
+  color: var(--nys-color-warning-strong);
+  text-align: center;
+  padding: var(--nys-space-200) var(--nys-space-400);
+  font-size: var(--nys-font-size-sm);
+  font-weight: var(--nys-font-weight-medium);
+  box-shadow: var(--nys-shadow-sm);
+}
+
+.demo-warning-banner strong {
+  font-weight: var(--nys-font-weight-bold);
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+}
+
+/* App-level layout */
+#app {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+#form-container {
+  flex: 1;
+}
+
+/* Form step content area - vertical padding only, horizontal handled by nys-padding-x-400 */
+.form-step-content {
+  padding: var(--nys-space-400) 0;
+}
+
+/* Confirmation page layout */
+.confirmation-page {
+  padding: var(--nys-space-400) 0;
+}
+
+/* Step heading */
+.step-heading {
+  margin-bottom: var(--nys-space-400);
+}
+
+/* Form section */
+.form-section {
+  margin-bottom: var(--nys-space-500);
+}
+
+.form-section-title {
+  font-size: var(--nys-font-size-lg);
+  font-weight: var(--nys-font-weight-semibold);
+  margin-bottom: var(--nys-space-300);
+  padding-bottom: var(--nys-space-200);
+  border-bottom: 1px solid var(--nys-color-border);
+}
+
+/* Form row for inline fields */
+.form-row {
+  display: flex;
+  gap: var(--nys-space-300);
+  flex-wrap: wrap;
+}
+
+.form-row > * {
+  flex: 1;
+  min-width: 200px;
+}
+
+/* Navigation buttons */
+.step-navigation {
+  display: flex;
+  flex-direction: row-reverse;
+  justify-content: space-between;
+  gap: var(--nys-space-300);
+  margin-top: var(--nys-space-500);
+  margin-bottom: var(--nys-space-600);
+  padding-top: var(--nys-space-400);
+  border-top: 1px solid var(--nys-color-border);
+}
+
+.step-navigation-primary {
+  display: flex;
+  gap: var(--nys-space-200);
+}
+
+/* Repeatable section */
+.repeatable-section {
+  margin-bottom: var(--nys-space-400);
+}
+
+.repeatable-item {
+  padding: var(--nys-space-300);
+  background-color: var(--nys-color-surface-raised);
+  border: 1px solid var(--nys-color-border);
+  border-left: 4px solid var(--nys-color-theme);
+  border-radius: var(--nys-radius-md);
+  margin-bottom: var(--nys-space-300);
+  position: relative;
+}
+
+.repeatable-item-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: var(--nys-space-300);
+}
+
+.repeatable-item-number {
+  font-weight: var(--nys-font-weight-semibold);
+}
+
+/* Empty repeatable section placeholder */
+.repeatable-empty {
+  background-color: var(--nys-color-surface-raised);
+  border: 2px dashed var(--nys-color-border);
+  border-radius: var(--nys-radius-md);
+  padding: var(--nys-space-400);
+  text-align: center;
+  color: var(--nys-color-text-weak);
+  margin-bottom: var(--nys-space-300);
+}
+
+/* Confirmation page */
+.confirmation-section {
+  margin-top: var(--nys-space-400);
+  background-color: var(--nys-color-surface);
+  border: 1px solid var(--nys-color-border);
+  border-radius: var(--nys-radius-md);
+  overflow: hidden;
+}
+
+.confirmation-section-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: var(--nys-space-300) var(--nys-space-400);
+  background-color: var(--nys-color-neutral-50);
+  border-bottom: 1px solid var(--nys-color-border);
+}
+
+.confirmation-section-title {
+  display: flex;
+  align-items: center;
+  gap: var(--nys-space-200);
+  font-size: var(--nys-font-size-lg);
+  font-weight: var(--nys-font-weight-semibold);
+  margin: 0;
+  color: var(--nys-color-text);
+}
+
+.confirmation-section-content {
+  padding: var(--nys-space-400);
+}
+
+.confirmation-section-content h3 {
+  font-size: var(--nys-font-size-sm);
+  font-weight: var(--nys-font-weight-semibold);
+  color: var(--nys-color-text-weak);
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  margin-top: var(--nys-space-400);
+  margin-bottom: var(--nys-space-200);
+  padding-bottom: var(--nys-space-100);
+  border-bottom: 1px solid var(--nys-color-border-light);
+}
+
+.confirmation-section-content h3:first-child {
+  margin-top: 0;
+}
+
+.confirmation-field {
+  display: flex;
+  flex-direction: column;
+  gap: var(--nys-space-050);
+  padding: var(--nys-space-200) 0;
+  border-bottom: 1px solid var(--nys-color-border-light);
+}
+
+.confirmation-field:last-child {
+  border-bottom: none;
+}
+
+.confirmation-field-label {
+  font-size: var(--nys-font-size-sm);
+  color: var(--nys-color-text-weak);
+}
+
+.confirmation-field-value {
+  font-weight: var(--nys-font-weight-semibold);
+  color: var(--nys-color-text);
+}
+
+/* Print styles */
+@media print {
+  .demo-warning-banner,
+  nys-unavheader,
+  nys-unavfooter,
+  nys-globalheader,
+  nys-globalfooter,
+  nys-backtotop,
+  nys-stepper,
+  nys-alert,
+  .step-navigation,
+  .no-print {
+    display: none !important;
+  }
+
+  .nys-padding-x-400 {
+    padding: 0 !important;
+  }
+
+  .step-heading {
+    margin-bottom: 0.5rem !important;
+  }
+
+  .confirmation-section {
+    page-break-inside: avoid;
+    border: 1px solid #ccc !important;
+    margin-top: 0.5rem !important;
+  }
+
+  .confirmation-section-header {
+    padding: 0.4rem 0.6rem !important;
+    background-color: #f0f0f0 !important;
+    -webkit-print-color-adjust: exact;
+    print-color-adjust: exact;
+  }
+
+  .confirmation-section-title {
+    font-size: 0.9rem !important;
+    color: #000 !important;
+  }
+
+  .confirmation-section-title nys-icon {
+    display: none;
+  }
+
+  .confirmation-section-content {
+    padding: 0.5rem 0.6rem !important;
+  }
+
+  .confirmation-section-content h3 {
+    font-size: 0.7rem !important;
+    margin-top: 0.5rem !important;
+    margin-bottom: 0.2rem !important;
+    padding-bottom: 0.1rem !important;
+  }
+
+  .confirmation-field {
+    padding: 0.15rem 0 !important;
+    gap: 0 !important;
+  }
+
+  .confirmation-field-label {
+    font-size: 0.65rem !important;
+  }
+
+  .confirmation-field-value {
+    font-size: 0.8rem !important;
+  }
+}
